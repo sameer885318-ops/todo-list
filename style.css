@@ -3,6 +3,7 @@ body {
     font-family: Arial, sans-serif;
     text-align: center;
     padding-top: 100px;
+    overflow: auto;
 }
 
 #input {
@@ -37,4 +38,41 @@ body {
     box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
     font-size: 18px;
     color: #333;
+
+    /* Long text ko next line mein bhejne ke liye */
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+
+    body {
+        padding-top: 50px;
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    #input {
+        width: 80%;
+        max-width: 250px;
+        padding: 10px;
+        font-size: 15px;
+    }
+
+    #btn1 {
+        margin-top: 10px;
+        margin-left: 0;
+        padding: 10px 18px;
+        font-size: 15px;
+    }
+
+      #p {
+        width: 80%;
+        margin: 20px auto;
+        padding: 15px;
+        font-size: 16px;
+        overflow-wrap: break-word;
+        word-wrap: break-word;
+    }
 }
